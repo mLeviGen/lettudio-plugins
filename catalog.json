@@ -42,6 +42,26 @@
       "zipUrl": "https://github.com/mLeviGen/lettudio-plugins/releases/latest/download/theme-oneui9.zip"
     },
     {
+      "id": "theme-ios26",
+      "name": "iOS 26",
+      "version": "1.0.0",
+      "type": "theme",
+      "description": "Стиль iOS 26: жидкое стекло с тонкой светлой гранью и бликом, плавающая навигация-капсула, крупные скругления; тонированное и прозрачное стекло, тёмная и светлая палитры",
+      "i18n": {
+        "en": {
+          "name": "iOS 26",
+          "description": "iOS 26 style: liquid glass with a thin light rim and highlight, floating capsule navigation, large rounded corners; tinted and clear glass, dark and light palettes"
+        },
+        "de": {
+          "name": "iOS 26",
+          "description": "iOS-26-Stil: flüssiges Glas mit feinem hellem Rand und Glanz, schwebende Kapsel-Navigation, große Rundungen; getöntes und klares Glas, dunkle und helle Palette"
+        }
+      },
+      "platforms": ["windows", "android"],
+      "url": "https://raw.githubusercontent.com/mLeviGen/lettudio-plugins/main/theme-ios26/plugin.json",
+      "zipUrl": "https://github.com/mLeviGen/lettudio-plugins/releases/latest/download/theme-ios26.zip"
+    },
+    {
       "id": "theme-material",
       "name": "Android Material",
       "version": "1.1.1",
